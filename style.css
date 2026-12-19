@@ -59,7 +59,7 @@ nav a + a::before {
 }
 
 nav a:hover,
-nav a[aria-current="page"] {
+nav a[aria-current] {
   color: var(--ink);
 }
 
@@ -178,6 +178,35 @@ h2.lead {
   color: var(--paper);
 }
 
+/* essay pages */
+.byline {
+  margin: -0.75rem 0 1.75rem;
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+.plate {
+  margin: 0 0 1.5rem;
+}
+
+.plate img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.plate figcaption {
+  font-size: 0.875rem;
+  color: var(--muted);
+  margin-top: 0.3rem;
+}
+
+.after {
+  margin-top: 2.25rem;
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
 hr {
   border: none;
   border-top: 1px solid var(--rule);
@@ -194,6 +223,12 @@ footer {
 
 footer a {
   color: var(--muted);
+}
+
+.updated {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
 }
 
 @media (max-width: 480px) {
