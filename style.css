@@ -148,6 +148,11 @@ li {
   font-variant-numeric: tabular-nums;
 }
 
+/* keeps a figure and its unit, or the address, on one line: a no-break space is twice as wide in Charter */
+.nb {
+  white-space: nowrap;
+}
+
 .q {
   margin-bottom: 1.3rem;
 }
